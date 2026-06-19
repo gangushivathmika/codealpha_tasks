@@ -1,0 +1,47 @@
+What is AI? - Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think, learn, and make decisions. It includes fields like machine learning, natural language processing, robotics, and computer vision. AI powers applications such as chatbots, recommendation systems, and autonomous vehicles.
+
+What is Python? - Python is a high-level, interpreted programming language known for its simplicity and readability. It is widely used in web development, data analysis, artificial intelligence, scientific computing, and automation.
+
+What is machine learning? - Machine learning is a subset of AI where algorithms learn patterns from data and improve performance over time without being explicitly programmed. Applications include spam detection, recommendation systems, predictive analytics, and medical diagnosis.
+
+What is deep learning? - Deep learning is a type of machine learning that uses artificial neural networks with multiple layers (deep networks). It powers applications like image recognition, speech recognition, and autonomous vehicles.
+
+What is NLP? - Natural Language Processing (NLP) is a branch of AI that enables computers to understand, interpret, and generate human language. Examples include chatbots, translation tools, sentiment analysis, and voice assistants.
+
+What is cloud computing? - Cloud computing delivers computing services (servers, storage, databases, networking, software) over the internet. It allows businesses and individuals to access scalable resources without owning physical hardware.
+
+What is SQL? - SQL (Structured Query Language) is a programming language used to manage and query relational databases. It allows you to insert, update, delete, and retrieve data efficiently.
+
+What is GitHub? - GitHub is a platform for hosting and collaborating on code repositories. It supports version control using Git, enabling developers to track changes, manage projects, and collaborate globally.
+
+What is TensorFlow? - TensorFlow is an open-source machine learning framework developed by Google. It provides tools for building and training models in deep learning, computer vision, and natural language processing.
+
+What is Docker? - Docker is a platform that allows developers to package applications into containers. Containers include all dependencies, making applications portable and consistent across environments.
+
+What is Kubernetes? - Kubernetes is an open-source system for automating the deployment, scaling, and management of containerized applications. It is widely used in cloud-native environments.
+
+What is an API? - An API (Application Programming Interface) is a set of rules that allows software applications to communicate with each other. APIs enable integration between different systems and services.
+
+What is blockchain? - Blockchain is a distributed ledger technology that records transactions across multiple computers securely and transparently. It is the foundation of cryptocurrencies like Bitcoin.
+
+What is cloud storage? - Cloud storage allows you to save files online so they can be accessed from any device with an internet connection. Examples include Google Drive, OneDrive, and Dropbox.
+
+What is data science? - Data science is the interdisciplinary field that combines statistics, programming, and domain expertise to analyze and interpret complex data. It is used to uncover insights, make predictions, and support decision-making.
+
+What is cybersecurity? - Cybersecurity refers to the practice of protecting systems, networks, and data from digital attacks. It includes measures like firewalls, encryption, and intrusion detection.
+
+What is big data? - Big data refers to extremely large datasets that cannot be processed with traditional methods. It involves technologies like Hadoop and Spark to store, process, and analyze data.
+
+What is IoT? - The Internet of Things (IoT) refers to the network of physical devices connected to the internet, collecting and sharing data. Examples include smart home devices, wearable fitness trackers, and industrial sensors.
+
+What is computer vision? - Computer vision is a field of AI that enables computers to interpret and understand visual information from the world. Applications include facial recognition, medical imaging, and autonomous driving.
+
+What is your refund policy? - Refunds are available within 7 days of purchase.
+
+How can I contact support? - You can contact support at support@example.com.
+
+What are your working hours? - Our working hours are 9 AM to 6 PM Monday to Friday.
+
+How do I track my order? - You can track your order from your account dashboard.
+
+Do you offer internships? - Yes, internship opportunities are announced on our careers page.
